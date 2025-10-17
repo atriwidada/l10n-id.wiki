@@ -7,7 +7,7 @@ Selamat datang ke catatan penerjemahan bahasa Indonesia. Wiki ini menggantikan/m
 # Target 2025
 
 # Distribusi
-## [Debian]
+## [Debian](Debian)
 ## [Fedora]
 ## Linux Mint
 ## OpenSUSE
